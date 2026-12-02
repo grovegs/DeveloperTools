@@ -1,7 +1,7 @@
 # GroveGames.DeveloperTools
 
 [![Build Status](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml)
-[![Tests](https://github.com/grovegs/DeveloperTools/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/tests.yml)
+[![Checks](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.DeveloperTools)](https://www.nuget.org/packages/GroveGames.DeveloperTools)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/DeveloperTools)](https://github.com/grovegs/DeveloperTools/releases/latest)
 
