@@ -1,9 +1,11 @@
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
 
 namespace GroveGames.DeveloperTools.Unity
 {
+    [NoAutoStaticsCleanup]
     public sealed class UnityDeveloperToolsSettings : ScriptableObject, IDeveloperToolsSettings
     {
         public const string ConfigName = "com.grovegames.developertools.settings";

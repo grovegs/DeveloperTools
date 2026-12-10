@@ -1,10 +1,12 @@
 using System;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 namespace GroveGames.DeveloperTools.Unity
 {
+    [NoAutoStaticsCleanup]
     public static class DeveloperToolsStyle
     {
         public const float Spacing = 16f;

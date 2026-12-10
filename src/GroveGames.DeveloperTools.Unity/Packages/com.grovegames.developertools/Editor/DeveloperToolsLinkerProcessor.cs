@@ -7,6 +7,7 @@ using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEditor.UnityLinker;
+using UnityEngine;
 
 namespace GroveGames.DeveloperTools.Unity.Editor
 {
@@ -22,7 +23,9 @@ namespace GroveGames.DeveloperTools.Unity.Editor
 
         public string GenerateAdditionalLinkXmlFile(BuildReport report, UnityLinkerBuildPipelineData data)
         {
-            var path = Path.Combine(data.inputDirectory, FileName);
+            var directory = Path.Combine(Application.dataPath, "..", "Library", "GroveGames");
+            Directory.CreateDirectory(directory);
+            var path = Path.Combine(directory, FileName);
             File.WriteAllText(path, BuildLinkXml(GetMembers()));
             return path;
         }
