@@ -83,6 +83,10 @@ namespace GroveGames.DeveloperTools.Unity
         {
             field.style.marginLeft = 0f;
             field.style.marginRight = 0f;
+            field.style.paddingLeft = LargeSpacing;
+            field.style.paddingRight = LargeSpacing;
+            field.style.backgroundColor = ControlColor;
+            SetBorderRadius(field.style, CornerRadius);
             var input = field.Q(className: TextInputBaseField<TValue>.inputUssClassName);
 
             if (input == null)
@@ -93,11 +97,11 @@ namespace GroveGames.DeveloperTools.Unity
             input.style.minHeight = ControlHeight;
             input.style.fontSize = ControlFontSize;
             input.style.color = TextColor;
-            input.style.backgroundColor = ControlColor;
-            input.style.paddingLeft = LargeSpacing;
-            input.style.paddingRight = LargeSpacing;
+            input.style.backgroundColor = Color.clear;
+            input.style.paddingLeft = 0f;
+            input.style.paddingRight = 0f;
             SetBorderWidth(input.style, 0f);
-            SetBorderRadius(input.style, CornerRadius);
+            SetBorderRadius(input.style, 0f);
         }
 
         public static void ApplyBold(VisualElement element, Font? boldFont)
