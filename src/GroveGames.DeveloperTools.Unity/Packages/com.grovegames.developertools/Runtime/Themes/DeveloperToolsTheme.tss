@@ -36,3 +36,9 @@
 .unity-scroll-view__vertical-scroller .unity-base-slider__dragger-border {
     display: none;
 }
+
+.unity-collection-view__item--selected,
+.unity-collection-view:focus .unity-collection-view__item--selected,
+.unity-collection-view__item--selected:hover {
+    background-color: rgb(51, 56, 69);
+}
