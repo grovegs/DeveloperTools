@@ -87,6 +87,7 @@ namespace GroveGames.DeveloperTools.Unity
             field.style.paddingRight = LargeSpacing;
             field.style.backgroundColor = ControlColor;
             SetBorderRadius(field.style, CornerRadius);
+            field.style.overflow = Overflow.Visible;
             var input = field.Q(className: TextInputBaseField<TValue>.inputUssClassName);
 
             if (input == null)
