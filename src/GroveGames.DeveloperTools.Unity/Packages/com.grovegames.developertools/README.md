@@ -92,7 +92,7 @@ builder.AddDeveloperToolsPage<LogsPage>();
 
 With [GroveGames.Input](https://github.com/grovegs/Input) installed, pointer presses and key presses sent through its dispatchers do not reach the game while the window is open. Each dispatcher the game registers is blocked; none is required.
 
-The window opens with a triple tap in the top left corner or with the toggle key. Both are set in Project Settings > GroveGames > Developer Tools, stored in a `UnityDeveloperToolsSettings` asset. It implements `IDeveloperToolsSettings` and adds the toggle key, the theme and the fonts. The window is built when the container initializes, so the first tap or key press costs no more than later ones; without the container, call `UnityDeveloperToolsWindow.Create()` once at startup.
+The window opens with a triple tap in the top left corner or with the toggle key. Both are set in Project Settings > GroveGames > Developer Tools, stored in a `UnityDeveloperToolsSettings` asset. It implements `IDeveloperToolsSettings` and adds the toggle key, the theme and the fonts.
 
 Options are read by reflection, so before every player build the editor writes a `link.xml` that keeps every `[DeveloperOption]` member, each options class's `OnValidate()` and the `TryParse` of every parsable field type. They survive managed code stripping at every level without `[Preserve]` or a `link.xml` in game code.
 
