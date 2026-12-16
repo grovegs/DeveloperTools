@@ -207,6 +207,9 @@ namespace GroveGames.DeveloperTools.Unity
             _root.Add(_hint);
             _pageVersion = -1;
             SyncPages();
+            _hint.style.opacity = 0f;
+            _hint.style.display = DisplayStyle.Flex;
+            _hintHideTime = Time.unscaledTime + _settings.TapInterval;
         }
 
         private VisualElement CreatePanel()
