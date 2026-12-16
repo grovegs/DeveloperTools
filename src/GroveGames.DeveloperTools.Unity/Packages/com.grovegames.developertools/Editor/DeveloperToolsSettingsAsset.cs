@@ -17,7 +17,7 @@ namespace GroveGames.DeveloperTools.Unity.Editor
         [InitializeOnLoadMethod]
         private static void CreateOnLoad()
         {
-            if (Application.isBatchMode || AssetDatabase.IsAssetImportWorkerProcess())
+            if (Application.isBatchMode || AssetDatabase.IsAssetImportWorkerProcess() || System.IO.File.Exists(AssetPath))
             {
                 return;
             }
@@ -27,6 +27,11 @@ namespace GroveGames.DeveloperTools.Unity.Editor
 
         private static void HandleDelayCall()
         {
+            if (System.IO.File.Exists(AssetPath))
+            {
+                return;
+            }
+
             GetOrCreate();
         }
 
