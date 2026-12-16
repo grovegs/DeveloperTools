@@ -2,7 +2,7 @@ using GroveGames.DependencyInjection;
 
 namespace GroveGames.DeveloperTools.Unity
 {
-    public sealed class DeveloperToolsEntryPoint : IFrameUpdatable
+    public sealed class DeveloperToolsEntryPoint : IInitializable, IFrameUpdatable
     {
         private readonly UnityDeveloperToolsWindow _window;
         private readonly UnityDeveloperToolsTrigger _trigger;
@@ -11,6 +11,11 @@ namespace GroveGames.DeveloperTools.Unity
         {
             _window = window;
             _trigger = new UnityDeveloperToolsTrigger(settings, window);
+        }
+
+        public void Initialize()
+        {
+            _window.Create();
         }
 
         public void FrameUpdate(DeltaTime deltaTime)

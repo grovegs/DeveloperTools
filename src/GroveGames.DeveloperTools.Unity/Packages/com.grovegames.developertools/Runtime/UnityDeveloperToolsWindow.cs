@@ -77,7 +77,6 @@ namespace GroveGames.DeveloperTools.Unity
                 return;
             }
 
-            EnsureCreated();
             _isOpen = true;
             HideHint();
             _panel!.style.display = DisplayStyle.Flex;
@@ -117,7 +116,6 @@ namespace GroveGames.DeveloperTools.Unity
             }
 
             _hintCorner = new Rect(corner.X - size, corner.Y, size, size);
-            EnsureCreated();
             ApplySafeArea();
             _hint!.style.display = DisplayStyle.Flex;
             _hint.style.opacity = Mathf.Lerp(MinimumHintOpacity, 1f, (float)taps / requiredTaps);
@@ -168,7 +166,7 @@ namespace GroveGames.DeveloperTools.Unity
             _isOpen = false;
         }
 
-        private void EnsureCreated()
+        public void Create()
         {
             if (_host != null)
             {
