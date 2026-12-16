@@ -85,11 +85,16 @@ namespace GroveGames.DeveloperTools.Unity.Editor
             AssetDatabase.SaveAssetIfDirty(settings);
         }
 
-        private static void AssignLogo(UnityDeveloperToolsSettings settings)
+        internal static void AssignLogo(UnityDeveloperToolsSettings settings)
         {
+            if (settings.Logo != null)
+            {
+                return;
+            }
+
             var logo = AssetDatabase.LoadAssetAtPath<Texture2D>(LogoPath);
 
-            if (settings.Logo == logo)
+            if (logo == null)
             {
                 return;
             }
