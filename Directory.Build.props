@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>In-app developer tools: an options model read from annotated fields and methods, with a UI Toolkit window for Unity</Description>
-    <PackageTags>developer-tools;debug;cheats;options;unity</PackageTags>
+    <Description>In-game developer tools in C# for Unity and .NET: options read from annotated fields and methods, shown in a UI Toolkit window.</Description>
+    <PackageTags>developer-tools;debugging;ui-toolkit;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

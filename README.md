@@ -1,11 +1,11 @@
 # GroveGames.DeveloperTools
 
+In-game developer tools in C# for Unity and .NET: options read from annotated fields and methods, shown in a UI Toolkit window.
+
 [![Build Status](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.DeveloperTools)](https://www.nuget.org/packages/GroveGames.DeveloperTools)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/DeveloperTools)](https://github.com/grovegs/DeveloperTools/releases/latest)
-
-In-app developer tools: an options model read from annotated fields and methods, with a UI Toolkit window for Unity
 
 ## Features
 
@@ -62,20 +62,20 @@ var options = DeveloperOptionsReader.Read(typeof(GameplayDeveloperOptions));
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.DeveloperTools` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.DeveloperTools` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/DeveloperTools.git?path=src/GroveGames.DeveloperTools.Unity/Packages/com.grovegames.developertools`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/DeveloperTools.git?path=src/GroveGames.DeveloperTools.Unity/Packages/com.grovegames.developertools`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 
