@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DeveloperTools;
+namespace GroveGames.DeveloperTools;
 
 public interface IDeveloperOptions
 {

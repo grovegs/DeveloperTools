@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 #if NET
 using System.Diagnostics.CodeAnalysis;
