@@ -1,4 +1,4 @@
-﻿
+
 namespace GroveGames.DeveloperTools.Tests;
 
 public sealed class DeveloperOptionsRegistryTests

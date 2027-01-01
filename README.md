@@ -108,10 +108,10 @@ Options are read by reflection, so before every player build the editor writes a
 ### Commands
 
 ```bash
-dotnet build                        # Build all projects
-dotnet format                       # Format code
-dotnet test                         # Run tests
-dotnet pack -c Release              # Create NuGet packages
+dotnet build           # Build all projects
+dotnet format          # Format code
+dotnet test            # Run tests
+dotnet pack -c Release # Create NuGet packages
 ```
 
 ### Requirements

@@ -1,4 +1,4 @@
-﻿namespace GroveGames.DeveloperTools.Scripting;
+namespace GroveGames.DeveloperTools.Scripting;
 
 [AttributeUsage(AttributeTargets.All)]
 public class PreserveAttribute : Attribute

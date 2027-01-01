@@ -1,4 +1,4 @@
-﻿using GroveGames.DeveloperTools.Scripting;
+using GroveGames.DeveloperTools.Scripting;
 
 namespace GroveGames.DeveloperTools;
 
