@@ -1,6 +1,6 @@
 # GroveGames.DeveloperTools
 
-Turn fields and methods into an in-game menu for cheats and tuning with one attribute. C# for Unity, with an engine-free .NET core.
+Turn fields and methods into an in-game menu for cheats and tuning with one attribute. C# for Unity.
 
 [![Build Status](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml)

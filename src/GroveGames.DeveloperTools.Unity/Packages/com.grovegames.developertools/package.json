@@ -2,7 +2,7 @@
   "name": "com.grovegames.developertools",
   "version": "0.9.5",
   "displayName": "GroveGames.DeveloperTools",
-  "description": "Turn fields and methods into an in-game menu for cheats and tuning with one attribute. C# for Unity, with an engine-free .NET core.",
+  "description": "Turn fields and methods into an in-game menu for cheats and tuning with one attribute. C# for Unity.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/DeveloperTools",
   "changelogUrl": "https://github.com/grovegs/DeveloperTools/releases",
