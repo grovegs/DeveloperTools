@@ -1,6 +1,6 @@
 # GroveGames.DeveloperTools
 
-In-game developer tools in C# for Unity and .NET: options read from annotated fields and methods, shown in a UI Toolkit window.
+Turn fields and methods into an in-game menu for cheats and tuning with one attribute. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/DeveloperTools/actions/workflows/checks.yml)
